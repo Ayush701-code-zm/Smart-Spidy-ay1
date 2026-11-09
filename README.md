@@ -51,7 +51,7 @@ npm install
 npm run dev
 ```
 
-Apply SQL in Supabase (`backend/full_schema_with_rls.sql` + RAG functions in the docs).
+Apply SQL in Supabase (`backend/full_schema_with_rls.sql` + RAG function in the docs).
 
 ## Demo
 
